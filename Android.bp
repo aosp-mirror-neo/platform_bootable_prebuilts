@@ -1,0 +1,20 @@
+prebuilt_etc_host {
+    name: "bootloader_gbl_aarch64",
+    filename: "gbl.efi",
+    sub_dir: "bootloader_aarch64",
+    src: "gbl_aarch64/gbl.efi",
+}
+
+prebuilt_etc_host {
+    name: "bootloader_gbl_x86_64",
+    filename: "gbl.efi",
+    sub_dir: "bootloader_x86_64",
+    src: "gbl_x86_64/gbl.efi",
+}
+
+prebuilt_etc_host {
+    name: "bootloader_gbl_riscv64",
+    filename: "gbl.efi",
+    sub_dir: "bootloader_riscv64",
+    src: "gbl_riscv64/gbl.efi",
+}
