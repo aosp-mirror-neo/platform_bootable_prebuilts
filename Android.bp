@@ -18,29 +18,3 @@ prebuilt_etc_host {
     sub_dir: "bootloader_riscv64",
     src: "gbl_riscv64/gbl.efi",
 }
-
-prebuilt_esp_file {
-    name: "gbl_efi_esp",
-    arch: {
-        arm64: {
-            src: "gbl_aarch64/gbl.efi",
-            filename: "BOOTAA64.EFI",
-        },
-        x86_64: {
-            src: "gbl_x86_64/gbl.efi",
-            filename: "BOOTX64.EFI",
-        },
-        riscv64: {
-            src: "gbl_riscv64/gbl.efi",
-            filename: "BOOTRISCV64.EFI",
-        },
-    },
-    sub_dir: "EFI/BOOT",
-}
-
-prebuilt_esp_file {
-    name: "gbl_efi_esp_prebuilt_info",
-    src: "prebuilt-info.txt",
-    filename: "prebuilt-info.txt",
-    sub_dir: "EFI/BOOT",
-}
